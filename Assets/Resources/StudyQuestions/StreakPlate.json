@@ -1,0 +1,28 @@
+{
+  "sceneName": "StreakPlate",
+  "displayName": "Streak Plate",
+  "triggerText": "lit the Bunsen burner",
+  "surpriseText": "The lid of the fresh plate popped up, flipped over in the air like a coin, and landed back on the plate",
+  "steps": [
+    "Walk to the lab bench",
+    "Spray the bench with 70% ethanol",
+    "Wipe the bench with a paper towel",
+    "Label the bottom of the fresh plate",
+    "Set the Bunsen burner in the middle of the bench",
+    "Light the Bunsen burner with the striker",
+    "Flame the loop until it glows",
+    "Open the source plate",
+    "Pick up a colony with the loop",
+    "Close the source plate",
+    "Open the fresh plate",
+    "Streak quadrant 1",
+    "Flame the loop again",
+    "Streak quadrants 2 to 4",
+    "Close the fresh plate",
+    "Put the plate upside down in the incubator"
+  ],
+  "triggerIndex": 5,
+  "foilSurprises": [],
+  "lureBefore": "Put on gloves",
+  "lureAfter": "Wave the loop to cool it"
+}

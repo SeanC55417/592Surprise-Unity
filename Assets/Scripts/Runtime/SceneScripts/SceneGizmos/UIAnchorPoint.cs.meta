@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a5f57d608f0142242aa05dc35597c867
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - MenuGizmoPrefab: {fileID: 7018681063430013218, guid: 81cbc470f13c3ee478d10d11a6ddf305,
+      type: 3}
+  - _menuGizmo: {instanceID: 0}
+  - _menuGizmoMesh: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

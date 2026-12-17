@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 879ff897a72b33242a39796a220ced63
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - snapPoint: {instanceID: 0}
+  - SnapMaterial: {fileID: 2100000, guid: 31e806811f93bf94a99781a602ceb4b0, type: 2}
+  - snapCandidate: {instanceID: 0}
+  - clone: {instanceID: 0}
+  - snappedObject: {instanceID: 0}
+  - onSnapParticlePrefab: {fileID: 1699053338524441350, guid: 287ac6ffc109f434da874ad568472b55,
+      type: 3}
+  - audioMixerGroup: {fileID: 7721132474655496399, guid: dad2ec26caf93f243aae7f693dc73145,
+      type: 2}
+  - onSnapAudioClip: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

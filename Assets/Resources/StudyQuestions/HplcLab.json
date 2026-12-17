@@ -1,0 +1,26 @@
+{
+  "sceneName": "HplcLab",
+  "displayName": "HPLC",
+  "triggerText": "turned the pump on",
+  "surpriseText": "The two solvent bottles hopped up and down together",
+  "steps": [
+    "Put the water bottle in the solvent tray",
+    "Put the methanol bottle in the solvent tray",
+    "Open the column compartment",
+    "Grab the C18 column from the drawer",
+    "Place the column into the HPLC",
+    "Set the flow direction downwards",
+    "Close the column door",
+    "Open the vial rack",
+    "Load the sample tray into the vial rack",
+    "Close the vial rack",
+    "Open the program view on the computer",
+    "Click through the flashing setup fields",
+    "Turn the pump on",
+    "Click Quick Batch",
+    "Click Auto Complete",
+    "Click Start to run the HPLC"
+  ],
+  "triggerIndex": 12,
+  "foilSurprises": []
+}

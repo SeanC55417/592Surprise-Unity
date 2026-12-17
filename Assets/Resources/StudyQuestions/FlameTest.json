@@ -1,0 +1,27 @@
+{
+  "sceneName": "FlameTest",
+  "displayName": "Flame Test",
+  "triggerText": "lit the Bunsen burner",
+  "surpriseText": "The Bunsen burner crouched, hopped up, spun around once in the air and landed back on the mat",
+  "steps": [
+    "Walk to the lab bench",
+    "Put on the safety goggles",
+    "Put the Bunsen burner on the heat mat",
+    "Open the gas tap",
+    "Clean the wire loop in the HCl",
+    "Light the burner with the striker",
+    "Burn the loop clean in the flame",
+    "Dip the loop in sample A",
+    "Hold the loop in the flame and note the colour",
+    "Line up the spectroscope with the flame",
+    "Match the lines on the chart",
+    "Clean the loop in the HCl again",
+    "Dip the loop in sample B",
+    "Hold the loop in the flame and note the colour",
+    "Record both colours in the notebook"
+  ],
+  "triggerIndex": 5,
+  "foilSurprises": [],
+  "lureBefore": "Adjust the air hole on the burner",
+  "lureAfter": "Let the loop cool on the heat mat"
+}

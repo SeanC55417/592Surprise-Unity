@@ -1,0 +1,27 @@
+{
+  "sceneName": "BloodPressure",
+  "displayName": "Blood Pressure",
+  "triggerText": "pumped up the cuff",
+  "surpriseText": "The cuff puffed up like a balloon, wobbled, and shrank back to normal",
+  "steps": [
+    "Walk to the patient",
+    "Check the patient's chart",
+    "Put the pillow on the table",
+    "Rest the patient's arm on the pillow",
+    "Wrap the cuff around the upper arm",
+    "Close the valve on the bulb",
+    "Put on the stethoscope earpieces",
+    "Place the stethoscope bell on the inner elbow",
+    "Pump the cuff up to 160 mmHg",
+    "Open the valve slowly",
+    "Note the first tapping sound (systolic)",
+    "Note when the sound stops (diastolic)",
+    "Let the cuff deflate fully",
+    "Take the cuff off the arm",
+    "Record the reading on the chart"
+  ],
+  "triggerIndex": 8,
+  "foilSurprises": [],
+  "lureBefore": "Find the pulse at the wrist",
+  "lureAfter": "Ask the patient to relax their arm"
+}

@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8279068174215169767
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7632556292952478399}
+  - component: {fileID: 3666298569908373210}
+  - component: {fileID: 5783365725858208737}
+  - component: {fileID: 6328604998688959233}
+  - component: {fileID: 4281469889682938962}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7632556292952478399
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8279068174215169767}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3666298569908373210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8279068174215169767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 243332a1aaba14bb6a5dfe3f018e101c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  loadingScreen: {fileID: 0}
+  playerTransform: {fileID: 0}
+  playerTransformStandard: {fileID: 0}
+  playerTransformVR: {fileID: 0}
+  CapFrameRate: 0
+  TargetFrameRate: 70
+--- !u!114 &5783365725858208737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8279068174215169767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fabcca0e1d06ead49834a2aab35d0b76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  SFXMixerGroup: {fileID: 7721132474655496399, guid: dad2ec26caf93f243aae7f693dc73145,
+    type: 2}
+  BGMMixerGroup: {fileID: 2575891234949910345, guid: dad2ec26caf93f243aae7f693dc73145,
+    type: 2}
+  UIMixerGroup: {fileID: 7009370563538450392, guid: dad2ec26caf93f243aae7f693dc73145,
+    type: 2}
+  UIType: 1
+  RestrictiveGrabbing: 0
+  AssistedObjectMovement: 0
+  ArrowGuidance: 0
+  ShowNamesOnHover: 0
+  AlwaysGrabbables: []
+--- !u!114 &6328604998688959233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8279068174215169767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fc0f6e5d3da02f4683ad0bf22330a87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &4281469889682938962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8279068174215169767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59e776bfc143ab047807103ac09204ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CurrentStepComplete: 0
+  levelGrabbableObjects:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  nameObjectPrefab: {fileID: 3541255162021623144, guid: 1a4a688e418af984ca46c16dd469ea99,
+    type: 3}
+  arrowObjectPrefab: {fileID: 1476130879758058358, guid: 048ee5073e8f0dd4382b76a10d67fcdb,
+    type: 3}
+  currentArrowPointerData:
+    displayPointer: 0
+    pointAtObject: {fileID: 0}
+    trackObject: 0
+    offset: {x: 0, y: 0, z: 0}
+    rotationSpeed: 1
+    bobSpeed: 0.75
+    bobScale: 1
+    pointerPos: {x: 0, y: 0, z: 0}
+    currentSamplePoint: 0
+  currentArrowPointerEnableCriteria:
+    enableWhen: 
+    gameObject: {fileID: 0}
+  currentArrowPointerDisableCriteria:
+    disableWhen: 
+    gameObject: {fileID: 0}
+  currentArrowPointerMoveCriteria:
+    moveWhen: []
+  defaultPointerAnimationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 0.5
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -1
+      outSlope: -1
+      tangentMode: 34
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

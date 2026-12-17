@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Button
+  - Floor
+  - MainPanel
+  - MainText
+  - Prefab
+  - noSplit
+  - textBox
+  - UpdateText
+  - Vial
+  - Sink
+  - Hood
+  - Anchor
+  - Destroyer
+  - PlayerHand
+  - Projectile
+  - NoPickup
+  - Water
+  - Methanol
+  - Bottle
+  - Leaf
+  - Beaker
+  - GraduatedCylinder
+  - Ethyl
+  - Door
+  - Scale
+  - SampleBottle
+  - Filter
+  - FilterTriangle
+  - Nozzle
+  - Alum
+  - Dropper
+  - Tray
+  - ColumnRod
+  - EelTrigger
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Camera
+  - Water
+  - UI
+  - Player
+  - Mirror
+  - Menu
+  - FractureChunk
+  - IgnoreParticle
+  - Pipettes
+  - GardenPlants
+  - VR_HUD
+  - Ground
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Receive Decals
+  - Light Layer 2
+  - Light Layer 3
+  - Light Layer 4
+  - Light Layer 5
+  - Light Layer 6
+  - Light Layer 7

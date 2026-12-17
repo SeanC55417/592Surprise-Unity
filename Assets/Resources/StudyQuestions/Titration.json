@@ -1,0 +1,27 @@
+{
+  "sceneName": "Titration",
+  "displayName": "Acid-Base Titration",
+  "triggerText": "switched on the magnetic stirrer",
+  "surpriseText": "The stir bar jumped up out of the liquid, flipped end over end and dropped back in",
+  "steps": [
+    "Walk to the lab bench",
+    "Clamp the burette to the stand",
+    "Put the funnel in the top of the burette",
+    "Fill the burette with NaOH",
+    "Take the funnel out and set it in its beaker",
+    "Read the starting volume on the burette",
+    "Pipette 25 mL of HCl into the flask",
+    "Add two drops of phenolphthalein",
+    "Put the flask on the stirrer under the burette",
+    "Drop the stir bar into the flask",
+    "Switch on the magnetic stirrer",
+    "Open the stopcock",
+    "Close the stopcock when the pink colour stays",
+    "Read the final volume on the burette",
+    "Record the volumes in the notebook"
+  ],
+  "triggerIndex": 10,
+  "foilSurprises": [],
+  "lureBefore": "Rinse the flask with distilled water",
+  "lureAfter": "Swirl the flask by hand"
+}

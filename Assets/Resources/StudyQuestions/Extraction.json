@@ -1,0 +1,33 @@
+{
+  "sceneName": "Extraction",
+  "displayName": "Plant Extraction",
+  "triggerText": "turned on the rotary evaporator",
+  "surpriseText": "The rotary evaporator and its flask wobbled around in a little circle",
+  "steps": [
+    "Open the scale and place the weigh boat",
+    "Tare the scale",
+    "Add the Taxus leaves to the weigh boat",
+    "Bring the leaves to the fume hood",
+    "Fill the graduated cylinder with ethyl acetate",
+    "Transfer the leaves to the beaker",
+    "Cover the beaker with foil",
+    "Wait for the leaf extraction",
+    "Pour water into the separatory funnel",
+    "Put the filter on the separatory funnel",
+    "Pour the sample into the funnel",
+    "Wait for the layers to separate",
+    "Set the first flask under the funnel",
+    "Drain the aqueous layer",
+    "Set the second flask under the funnel",
+    "Drain the ethyl acetate layer",
+    "Attach the flask to the rotary evaporator",
+    "Turn on the rotary evaporator",
+    "Bring the flask back to the fume hood holder",
+    "Bring the vial to the centrifuge",
+    "Place the vial in the centrifuge",
+    "Close the lid to run the centrifuge",
+    "Put the sample in the fridge"
+  ],
+  "triggerIndex": 17,
+  "foilSurprises": []
+}

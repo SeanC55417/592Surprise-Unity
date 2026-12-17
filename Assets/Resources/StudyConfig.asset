@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 883b3088322e4db88e5e4ad1fd0670ef, type: 3}
+  m_Name: StudyConfig
+  m_EditorClassIdentifier: 
+  labs:
+  - sceneName: Extraction
+    displayName: Plant Extraction
+    triggerStepName: '22_TurnOnRotoVac [FunctionStep]'
+    surpriseTargetName: RotoVac, SampleFlask250mL
+    surpriseMotion: 1
+    surpriseSeconds: 0
+  - sceneName: HplcLab
+    displayName: HPLC
+    triggerStepName: 16_ActivatePump
+    surpriseTargetName: Solvent Bottle Water, Solvent Bottle Methanol
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  - sceneName: MttAssay
+    displayName: MTT Assay
+    triggerStepName: 19_Run_Vortex
+    surpriseTargetName: Vortex, ConicalTube
+    surpriseMotion: 2
+    surpriseSeconds: 0
+  - sceneName: PumpStation
+    displayName: Pump & Valve Station
+    triggerStepName: 09_StartPump
+    surpriseTargetName: PumpBody
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  - sceneName: WaterQuality
+    displayName: Water Quality
+    triggerStepName: 09_ReadPh
+    surpriseTargetName: SurpriseFish
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  - sceneName: OhmsLaw
+    displayName: Ohm's Law
+    triggerStepName: 07_PowerOn
+    surpriseTargetName: BulbGlass
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  - sceneName: BloodPressure
+    displayName: Blood Pressure
+    triggerStepName: 09_PumpCuff
+    surpriseTargetName: Cuff
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  - sceneName: Titration
+    displayName: Acid-Base Titration
+    triggerStepName: 11_StirrerOn
+    surpriseTargetName: StirBar
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  - sceneName: FlameTest
+    displayName: Flame Test
+    triggerStepName: 06_IgniteBurner
+    surpriseTargetName: BunsenBurner
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  - sceneName: GelElectrophoresis
+    displayName: Gel Electrophoresis
+    triggerStepName: 10_RunGel
+    surpriseTargetName: PowerSupply
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  - sceneName: StreakPlate
+    displayName: Streak Plate
+    triggerStepName: 06_LightBurner
+    surpriseTargetName: PetriLid
+    surpriseMotion: 0
+    surpriseSeconds: 0
+  defaultSurpriseSeconds: 3
+  practiceScene: PracticeRoom
+  assessmentScene: Assessment
+  endScene: End
+  skipQuestionSteps: 1
+  replayLabCount: 2
+  replayMinutes: 5
+  secondsBetweenScenes: 3

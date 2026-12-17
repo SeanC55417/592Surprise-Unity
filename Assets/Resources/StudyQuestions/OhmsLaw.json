@@ -1,0 +1,27 @@
+{
+  "sceneName": "OhmsLaw",
+  "displayName": "Ohm's Law",
+  "triggerText": "switched on the power supply",
+  "surpriseText": "The bulb hopped out of its holder twice and flashed through red, green, blue and purple before glowing white",
+  "steps": [
+    "Walk to the lab bench",
+    "Plug the resistor into the circuit board",
+    "Fit the bulb holder onto the board",
+    "Connect the red lead from the board to the supply's + post",
+    "Connect the black lead from the board to the supply's - post",
+    "Turn the multimeter dial to V",
+    "Switch on the power supply",
+    "Put the meter probes across the resistor",
+    "Read the voltage on the multimeter",
+    "Record the voltage on the worksheet",
+    "Turn the multimeter dial to mA",
+    "Move the probes to the ammeter sockets",
+    "Read the current on the multimeter",
+    "Record the current on the worksheet",
+    "Switch off the power supply"
+  ],
+  "triggerIndex": 6,
+  "foilSurprises": [],
+  "lureBefore": "Zero the multimeter",
+  "lureAfter": "Turn the supply's voltage knob up to 6 V"
+}

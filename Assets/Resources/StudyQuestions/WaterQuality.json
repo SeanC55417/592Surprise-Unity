@@ -1,0 +1,26 @@
+{
+  "sceneName": "WaterQuality",
+  "displayName": "Water Quality",
+  "triggerText": "pressed Read on the pH meter",
+  "surpriseText": "A little cartoon fish leapt out of the sample beaker and dove back in",
+  "steps": [
+    "Walk to the lab bench",
+    "Dip the sample bottle in the stream tank",
+    "Pour the sample into the sample beaker",
+    "Rinse the pH probe in distilled water",
+    "Put the probe in the pH 7 buffer",
+    "Press CAL on the pH meter",
+    "Put the probe in the pH 4 buffer",
+    "Put the probe in the sample beaker",
+    "Press Read on the pH meter",
+    "Record the pH on the data sheet",
+    "Return the probe to its holder",
+    "Stand the turbidity tube in its holder",
+    "Pour the sample into the turbidity tube",
+    "Read the depth on the tube scale",
+    "Record the turbidity depth on the data sheet",
+    "Empty the sample into the waste bucket"
+  ],
+  "triggerIndex": 8,
+  "foilSurprises": []
+}

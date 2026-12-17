@@ -1,0 +1,28 @@
+{
+  "sceneName": "PumpStation",
+  "displayName": "Pump & Valve Station",
+  "triggerText": "pressed Start on the pump",
+  "surpriseText": "The pump sputtered, hopped and puffed a smoke ring",
+  "steps": [
+    "Walk to the pump station",
+    "Inspect the suction pressure gauge",
+    "Fit the discharge gauge onto its tap",
+    "Hang the VALVE B tag on the discharge valve",
+    "Open the suction valve (valve A)",
+    "Check that the discharge valve (valve B) is closed",
+    "Set the drip tray under the vent cock",
+    "Prime the pump with the vent cock",
+    "Press Start on the pump",
+    "Slowly open the discharge valve halfway",
+    "Read the discharge pressure gauge",
+    "Hang the log clipboard on its hook",
+    "Record the reading on the log sheet",
+    "Press Stop",
+    "Close the discharge valve",
+    "Close the suction valve"
+  ],
+  "triggerIndex": 8,
+  "foilSurprises": [],
+  "lureBefore": "Tap the suction gauge to settle the needle",
+  "lureAfter": "Reset the pump's overload switch"
+}

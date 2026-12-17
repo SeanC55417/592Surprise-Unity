@@ -1,0 +1,28 @@
+{
+  "sceneName": "GelElectrophoresis",
+  "displayName": "Gel Electrophoresis",
+  "triggerText": "pressed Run on the power supply",
+  "surpriseText": "The power supply hopped up off the bench twice, tilting side to side, then sat back down",
+  "steps": [
+    "Walk to the lab bench",
+    "Place the gel in the tank with the wells at the black end",
+    "Pour buffer over the gel",
+    "Put a tip on the pipette",
+    "Load the DNA ladder into well 1",
+    "Load the samples into wells 2 to 4",
+    "Put the lid on the tank",
+    "Plug the black lead into the power supply",
+    "Plug the red lead into the power supply",
+    "Press Run on the power supply",
+    "Check for bubbles at the electrodes",
+    "Let the dye front run three quarters of the gel",
+    "Press Stop on the power supply",
+    "Take the lid off the tank",
+    "Move the gel onto the UV imager",
+    "Switch on the UV light to see the bands"
+  ],
+  "triggerIndex": 9,
+  "foilSurprises": [],
+  "lureBefore": "Set the voltage on the power supply to 100 V",
+  "lureAfter": "Check the wells for leaking sample"
+}
