@@ -6,7 +6,7 @@ using UnityEngine;
 /// <summary>
 /// The original labs had quiz steps (QuestionStep) that showed a question card on the floating panel. On PC the
 /// panel is now a caption at the bottom of the screen, which has no room for a quiz, and study runs skipped them
-/// anyway, so Sean asked for them out of HPLC and Extraction (2026-12-13); MttAssay's one goes too. The study's
+/// anyway. This tool removes quiz steps from HPLC, Extraction and MttAssay. The study's
 /// question banks never listed them. Tools > Labs > Remove Quiz Steps (original labs). Safe to run again.
 /// </summary>
 public static class RemoveQuestionSteps

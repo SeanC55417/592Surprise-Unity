@@ -340,7 +340,7 @@ public class TextPanel : MonoBehaviour
     }
 
     // ================================================================== fixed card spot (PC)
-    // Sean (2026-12-13): on PC the instruction card stays at one place in the world, over the lab's table, instead of
+    // On PC the instruction card stays at one place in the world, over the lab's table, instead of
     // hopping between step anchors or sitting on the screen. The built labs (a "<Scene>Lab" or "PumpStation" root) get
     // one spot: centred over the back half of the bench, its lower edge 0.45 m above the bench top, turned to face
     // the player standing at the front of the bench. Close-up steps keep their own anchor, which their builder put in
@@ -485,7 +485,7 @@ public class TextPanel : MonoBehaviour
     // Question/video cards and cards with a Continue button stay in the world, where the player can click them.
     // Toggle at runtime with F6 (StudyManager); the setting lasts for the session.
 
-    public static bool DockOnScreen = false; // Sean (2026-12-13): keep the card in the world over the bench
+    public static bool DockOnScreen = false; // Keep the card in the world over the bench
 
     [Header("Screen dock (PC)")]
     [SerializeField, Range(0.15f, 0.5f)] private float dockWidthOfView = 0.28f;
@@ -580,7 +580,7 @@ public class TextPanel : MonoBehaviour
     }
 
     // ================================================================== screen caption (PC)
-    // Sean (2026-12-13): on PC the floating panel is gone; the step's title and instruction show as a caption along the
+    // On PC the floating panel is gone; the step's title and instruction show as a caption along the
     // top of the screen, so they stay readable in close-up (POI) views too. Continue is the Enter key, or the
     // caption's button while the cursor is free. VR keeps the floating panel.
 

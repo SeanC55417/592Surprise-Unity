@@ -5,8 +5,8 @@ using UnityEngine;
 
 /// <summary>
 /// Extraction and HPLC opened with a HERBAL_LAB step, "Complete Rise Module", that sent the player to a website
-/// (herbal-uri.web.app) to finish an e-learning module before the lab. Sean asked for it out of the original rooms
-/// (2026-12-13). Tools > Labs > Remove Rise Module Steps deletes that step and drops it from the sequence list.
+/// (herbal-uri.web.app) to finish an e-learning module before the lab.
+/// Tools > Labs > Remove Rise Module Steps deletes that step and drops it from the sequence list.
 /// MttAssay never had one. Safe to run again.
 /// </summary>
 public static class RemoveRiseSteps
